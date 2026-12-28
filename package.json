@@ -1,0 +1,41 @@
+{
+  "name": "sri-lanka-location-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "sri-lanka-location-mcp": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "description": "Sri Lanka provinces, districts, and cities as MCP tools for AI assistants",
+  "homepage": "https://github.com/pawanhirumina/sri-lanka-location-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/pawanhirumina/sri-lanka-location-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pawanhirumina/sri-lanka-location-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "sri-lanka",
+    "provinces",
+    "districts",
+    "cities",
+    "ai",
+    "claude",
+    "cursor"
+  ],
+  "license": "MIT",
+  "author": "pawanhirumina",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "sri-lanka-province-district-city": "^1.0.0",
+    "zod": "^4.6.7"
+  }
+}
