@@ -48,4 +48,4 @@ Data from [sri-lanka-province-district-city](https://github.com/dilshan24142/sri
 
 ## License
 
-(MIT)[./MIT]
+[MIT](./MIT)
