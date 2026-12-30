@@ -47,8 +47,8 @@ It will call these tools to get the real hierarchy instead of guessing.
 
 ## Credits
 
-Data from [sri-lanka-province-district-city](https://github.com/dilshan24142/sri-lanka-province-district-city) by Dilshan.
+Data from [sri-lanka-province-district-city](https://github.com/dilshan24142/sri-lanka-province-district-city) by [@Dilshan](https://github.com/dilshan24142).
 
 ## License
 
-[MIT](./MIT)
+[MIT](./LICENSE)
