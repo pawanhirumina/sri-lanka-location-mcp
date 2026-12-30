@@ -1,6 +1,9 @@
 # sri-lanka-location-mcp
 
-🇱🇰 Stop your AI from hallucinating Sri Lankan districts. Give it the real data.
+Stop your AI from hallucinating Sri Lankan districts. Give it the real data.
+
+<img width="100%"  alt="image" src="https://github.com/user-attachments/assets/416cee22-a70d-48e9-9b38-9420131e44b1" />
+
 
 An MCP server that gives AI assistants accurate Sri Lanka location data:
 9 provinces, 25 districts, and 2,000+ cities/towns.
